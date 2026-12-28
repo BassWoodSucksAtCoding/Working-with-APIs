@@ -1,6 +1,11 @@
 const img = document.querySelector('img');
 
-fetch('https://api.giphy.com/v1/gifs/random?api_key=YOUR_KEY_HERE&tag=cats&rating=g')
-    .then(function(response) {
-      console.log(response.json());
-    });
+function getRandomGif(){
+    fetch('https://api.giphy.com/v1/gifs/random?api_key=GkPfPdJlL2By7L296CKTa0hjGHmHgMTg&tag=cats&rating=g')
+        .then(function(response) {
+        return response.json();
+        })
+        .then(function(response) {
+        img.src = response.data.images.original.url;
+        });
+}

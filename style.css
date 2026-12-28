@@ -1,139 +1,16 @@
-:root {
-    font-family: "Inter", sans-serif;
-
-    --gray: #3131318a;
-    --gray-very-light: #edf2f5;
-    --gray-light: rgba(219, 222, 224, 0.767);
-    
-    --blue: #566696;
-    --blue-dark: #374264;
-
-    --red: #cc4141;
-    --red-light: #cc414144;
-
-    --font-color: #7d8c94;
-}
-
-.required::after {
-    content: "*";
-    color: red;
-}
-
-dialog {
-    padding: 30px;
-
-    width: 27vw;
-    height: fit-content;
-    margin: auto;
-
-    outline: none;
-    border: none;
-
-    box-shadow: 5px 10px 10px var(--gray);
-}
-
-dialog::backdrop {
-  background-color: rgba(0, 0, 0, 0.39); 
-  backdrop-filter: blur(2px);
-}
-
 body {
-    background-image: url("background.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    min-height: 100vh;
-}
-
-form {
+    background-color: #0a0a0a;
     display: flex;
-    flex-direction: column;
-    gap: 20px;
+    justify-content: center;
     align-items: center;
-}
 
-form > div {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-}
-
-p {
-    font-size: 12px;
-}
-
-a:link {
-    color: var(--blue);
-}
-
-a:visited {
-    color: var(--blue-dark);
-}
-
-input {
-    background-color: var(--gray-very-light);
-    border: none;
-    border-radius: 3px;
-
-    color: var(--font-color);
-
-    height: 2em;
-
-    text-indent: 5px;
-}
-
-input:focus {
-    outline: 2px solid var(--gray-light);
-}
-
-.nomatch,
-input:user-invalid {
-    outline: 2px solid var(--red);
-    background-color: var(--red-light);
-    color: var(--red);
-}
-
-input:user-invalid:focus,
-.nomatch:focus {
-    outline: 2px solid var(--red);
+    height: 100vh;
+    width: 100vw;
 }
 
 img {
-    margin: auto;
-}
-
-button {
-    background-color: var(--blue);
-    width: 100%;
-    height: 3em;
-
-    border: none;
-    outline: none;
     border-radius: 5px;
-    color: white;
-}
+    border: 3px solid #242323;
 
-button:hover{
-    background-color: var(--blue-dark);
-    cursor: pointer;
-}
-
-.error {
-    color: var(--red);
-    font-size: 14px;
-}
-
-.active {
-    display: block;
-}
-
-.inactive {
-    display: none;
-}
-
-.submit {
-    color: rgb(39, 99, 39);
-    font-size: 14px;
-    margin: auto;
-    margin-top: 5px;
+    min-height: 75vh;
 }
