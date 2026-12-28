@@ -3,6 +3,8 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-direction: column;
+    gap: 30px;
 
     height: 100vh;
     width: 100vw;
@@ -13,4 +15,20 @@ img {
     border: 3px solid #242323;
 
     min-height: 75vh;
+}
+
+button {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 5px;
+    border: 3px solid #242323;
+    background-color:  #171717;
+    color: white;
+
+    height: 3em;
+    width: clamp(min(250px), 300px,max(15vw));
+}
+
+button:hover {
+    background-color: #111111;
+    cursor: pointer;
 }
